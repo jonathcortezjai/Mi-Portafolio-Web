@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de [Tu Nombre] - Estudiante de Ingeniería de Software">
+    
+    <!-- Título de la página -->
+    <title>Portafolio - Cortez Jaime Jonathan S.</title>
+    
+    <!-- Enlace a hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- ========================================
+         HEADER: Navegación Principal
+         ======================================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <!-- EDITABLE: Cambia tu nombre o marca personal aquí -->
+            <a href="#" class="nav__logo">Cortez Jaime Jonathan S.</a>
+            
+            <!-- Menú de navegación con anclas internas -->
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#proyectos" class="nav__link">Proyectos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contacto" class="nav__link">Contacto</a>
+                </li>
+            </ul>
+            
+            <!-- Botón hamburguesa para móviles -->
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         MAIN: Contenido Principal
+         ======================================== -->
+    <main class="main">
+        
+        <!-- ========================================
+             SECCIÓN HERO: Presentación Principal
+             ======================================== -->
+        <section class="hero" id="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <!-- EDITABLE: Cambia tu nombre completo -->
+                    <h1 class="hero__title">Cortez Jaime Jonathan Santiago</h1>
+                    
+                    <!-- EDITABLE: Cambia tu descripción profesional -->
+                    <p class="hero__description">
+                        Estudiante de Ingeniería de Software apasionado por el desarrollo web 
+                        y las tecnologías emergentes.
+                    </p>
+                    
+                    <!-- Botones de acción -->
+                    <div class="hero__buttons">
+                        <!-- IMPORTANTE: Coloca tu archivo CV.pdf en la misma carpeta que index.html -->
+                        <a href="CV.pdf" download="CV.pdf" class="btn btn--primary">
+                            Descargar CV
+                        </a>
+                        
+                        <!-- EDITABLE: Reemplaza el número de WhatsApp (formato: código país + número sin espacios) -->
+                        <a href="https://wa.me/593990037214?text=Hola,%20vi%20tu%20portafolio%20y%20me%20gustaría%20contactarte" 
+                           target="_blank" 
+                           class="btn btn--secondary">
+                            WhatsApp
+                        </a>
+                        
+                        <!-- EDITABLE: Reemplaza con tu URL de LinkedIn -->
+                        <a href="https://www.linkedin.com/in/jonathan-santiago-cortez-jaime-1261b53a8" 
+                           target="_blank" 
+                           class="btn btn--secondary">
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Imagen de perfil opcional -->
+                <div class="hero__image">
+                    <!-- OPCIONAL: Agrega tu foto de perfil aquí -->
+                    <img src="imagenes/perfil.jpg" alt="Foto de Perfil de Jonathan Cortez" class="hero__profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECCIÓN SOBRE MÍ
+             PLANTILLA EDITABLE
+             ======================================== -->
+        <section class="about" id="sobre-mi">
+            <div class="about__container container">
+                <!-- EDITABLE: Título de la sección -->
+                <h2 class="section__title">Sobre mí</h2>
+                
+                <div class="about__content">
+                    <!-- EDITABLE: Información personal -->
+                    <div class="about__text">
+                        <p class="about__paragraph">
+                            <!-- PERSONALIZA: Información sobre ti como estudiante -->
+                            Soy estudiante universitario de <strong>Ingeniería de Software</strong> 
+                            en la Universidad de Guayaquil. Actualmente me encuentro en 3 semestre 
+                            de la carrera, donde he desarrollado habilidades en desarrollo web, 
+                            programación y diseño de software.
+                        </p>
+                        
+                        <p class="about__paragraph">
+                            <!-- PERSONALIZA: Tus intereses y motivaciones -->
+                            Me apasiona crear soluciones tecnológicas que generen impacto positivo. 
+                            Estoy constantemente aprendiendo nuevas tecnologías y metodologías para 
+                            mejorar mis habilidades como desarrollador.
+                        </p>
+                    </div>
+                    
+                    <!-- EDITABLE: Intereses académicos -->
+                    <div class="about__interests">
+                        <h3 class="about__subtitle">Intereses Académicos</h3>
+                        <ul class="about__list">
+                            <!-- PERSONALIZA: Agrega tus propios intereses -->
+                            <li>Desarrollo Web Full Stack</li>
+                            <li>Creación y gestión de APIs</li>
+                            <li>Aplicaciones con Inteligencia Artificial</li>
+                            <li>Arquitectura y diseño de software</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- EDITABLE: Habilidades técnicas -->
+                    <div class="about__skills">
+                        <h3 class="about__subtitle">Habilidades Técnicas</h3>
+                        <div class="skills__container">
+                            <!-- PERSONALIZA: Agrega tus habilidades y niveles -->
+                            <div class="skill">
+                                <span class="skill__name">Java</span>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <span class="skill__name">HTML/CSS</span>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <span class="skill__name">JavaScript</span>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <span class="skill__name">Git/GitHub</span>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECCIÓN PROYECTOS
+             CARRUSEL DE IMÁGENES
+             ======================================== -->
+        <section class="projects" id="proyectos">
+            <div class="projects__container container">
+                <h2 class="section__title">Mis Proyectos</h2>
+                
+                <!-- Carrusel de proyectos -->
+                <div class="carousel">
+                    <!-- Contenedor de slides -->
+                    <div class="carousel__track-container">
+                        <ul class="carousel__track" id="carousel-track">
+                            
+                            <!-- PROYECTO 1 - EDITABLE -->
+                            <li class="carousel__slide carousel__slide--active">
+                                <div class="project__card">
+                                    <!-- PERSONALIZA: Agrega la ruta de tu imagen -->
+                                    <div class="project__image">
+                                        <img src="imagenes/juego.png" alt="Captura del videojuego El Viaje" class="project-img-local">
+                                    </div>
+                                    <div class="project__content">
+                                        <!-- PERSONALIZA: Título del proyecto -->
+                                        <h3 class="project__title">Desarrollo de Videojuego</h3>
+                                        <!-- PERSONALIZA: Descripción del proyecto -->
+                                        <p class="project__description">
+                                            Videojuego educativo en 2D de tipo plataformero, inspirado en la cultura y tradiciones ecuatorianas.
+                                            Diseñado para fomentar el aprendizaje de manera divertida, integrando elementos culturales, retos
+                                            interactivos y mecánicas accesibles para todo tipo de jugadores.
+                                        </p>
+                                        <!-- PERSONALIZA: Tecnologías utilizadas -->
+                                        <div class="project__tags">
+                                            <span class="tag">Gdevelop</span>
+                                            <span class="tag">GdevelopLógica</span>
+                                            <span class="tag">LibreSprite</span>
+                                        </div>
+                                        <div class="hero__buttons" style="margin-top: 20px;">
+                                            <a href="https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO" target="_blank" class="btn btn--primary">
+                                                Ver Código en GitHub
+                                            </a>   
+                                        </div>    
+                                </div>
+                            </li>
+                            
+                            <!-- PROYECTO 2 - EDITABLE -->
+                            <li class="carousel__slide">
+                                <div class="project__card">
+                                    <div class="project__image">
+                                        <img src="imagenes/tienda.png" alt="Captura de E-commerce" class="project-img-local">
+                                    </div>
+                                    <div class="project__content">
+                                        <h3 class="project__title">Implementación de E-Commerce</h3>
+                                        <p class="project__description">
+                                            Desarrollo de una tienda en línea completa con carrito de compras funcional y filtros avanzados
+                                            para productos. Se integró un sistema de pago seguro, optimizado para ofrecer una experiencia
+                                            confiable y fluida al usuario. Construida con XAMPP, WordPress y WooCommerce.
+                                        </p>
+                                        <div class="project__tags">
+                                            <span class="tag">XAMPP</span>
+                                            <span class="tag">WordPress</span>
+                                            <span class="tag">WooCommerce</span>
+                                        </div>
+                                        <div class="hero__buttons" style="margin-top: 20px;">
+                                            <a href="https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO" target="_blank" class="btn btn--primary">
+                                                Ver Código en GitHub
+                                            </a>   
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <!-- PROYECTO 3 - EDITABLE -->
+                            <li class="carousel__slide">
+                                <div class="project__card">
+                                    <div class="project__image">
+                                        <img src="imagenes/web.png" alt="Captura de Formulario de Contacto" class="project-img-local">
+                                    </div>
+                                    <div class="project__content">
+                                        <h3 class="project__title">Desarrollo de Portafolio Web</h3>
+                                        <p class="project__description">
+                                            Desarrollo de un portafolio web interactivo y moderno, creado para presentar proyectos
+                                            personales y profesionales. Incluye un diseño responsivo optimizado para diferentes dispositivos
+                                            y navegadores, garantizando una experiencia visual atractiva y funcional.
+                                        </p>
+                                        <div class="project__tags">
+                                            <span class="tag">HTML</span>
+                                            <span class="tag">CSS</span>
+                                            <span class="tag">JavaScript</span>
+                                        </div>
+                                        <div class="hero__buttons" style="margin-top: 20px;">
+                                            <a href="https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO" target="_blank" class="btn btn--primary">
+                                                Ver Código en GitHub
+                                            </a>   
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <!-- PROYECTO 4 -->
+                            <li class="carousel__slide">
+                                <div class="project__card">
+                                    <div class="project__image">
+                                        <img src="imagenes/cubo.png" alt="Proyecto 4" class="project-img-local">
+                                    </div>
+                                    <div class="project__content">
+                                        <h3 class="project__title">Desarrollo de Merge Cube</h3>
+                                        <p class="project__description">
+                                            Proyecto interactivo en realidad aumentada que utiliza el Merge Cube para visualizar objetos 3D 
+                                            desde dispositivos móviles, enfocado en educación y tecnología. Se trabajó con herramientas como Delightex Studio, 
+                                            programación por bloques y modelado en Blender.
+                                        </p>
+                                        <div class="project__tags">
+                                            <span class="tag">Delightex Studio</span> 
+                                            <span class="tag">Programación por Bloques</span>
+                                            <span class="tag">Blender</span>
+                                        </div>
+                                        <div class="hero__buttons" style="margin-top: 20px;">
+                                            <a href="https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO" target="_blank" class="btn btn--primary">
+                                                Ver Código en GitHub
+                                            </a>   
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <!-- PROYECTO 5 -->
+                            <li class="carousel__slide">
+                                <div class="project__card">
+                                    <div class="project__image">
+                                        <img src="imagenes/proximamente.jpg" alt="Proyecto 5" class="project-img-local">
+                                    </div>
+                                    <div class="project__content">
+                                        <h3 class="project__title">Desarrollo de Moodle</h3>
+                                        <p class="project__description">
+                                            Próximamente.....
+                                            En proceso de desarrollo....
+                                            Se aproximan nuevas novedades....
+                                        </p>
+                                        <div class="project__tags">
+                                            <span class="tag">...</span>
+                                            <span class="tag">...</span>
+                                            <span class="tag">...</span>
+                                            <span class="tag">...</span>
+                                        </div>
+                                        <div class="hero__buttons" style="margin-top: 20px;">
+                                            <a href="https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO" target="_blank" class="btn btn--primary">
+                                                Ver Código en GitHub
+                                            </a>   
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                    
+                    <!-- Botones de navegación del carrusel -->
+                    <button class="carousel__button carousel__button--left" id="carousel-prev">
+                        &#10094;
+                    </button>
+                    <button class="carousel__button carousel__button--right" id="carousel-next">
+                        &#10095;
+                    </button>
+                    
+                    <!-- Indicadores de navegación -->
+                    <div class="carousel__nav" id="carousel-nav">
+                        <!-- Los indicadores se generan automáticamente con JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECCIÓN CONTACTO
+             FORMULARIO DE CONTACTO
+             ======================================== -->
+        <section class="contact" id="contacto">
+            <div class="contact__container container">
+                <h2 class="section__title">Contacto</h2>
+                
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <p class="contact__text">
+                            ¿Tienes un proyecto en mente o quieres colaborar? 
+                            No dudes en contactarme. Estoy abierto a nuevas oportunidades 
+                            y desafíos.
+                        </p>
+                        
+                        <!-- EDITABLE: Información de contacto -->
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <strong>Email:</strong>
+                                <!-- PERSONALIZA: Tu email -->
+                                <span>jonathan.cortezjai@ug.edu.ec</span>
+                            </div>
+                            <div class="contact__item">
+                                <strong>Ubicación:</strong>
+                                <!-- PERSONALIZA: Tu ubicación -->
+                                <span>Guayaquil, Ecuador</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulario de contacto -->
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nombre</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                class="form__input" 
+                                placeholder="Tu nombre completo"
+                                required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" class="form__label">Correo electrónico</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form__input" 
+                                placeholder="tu@email.com"
+                                required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                class="form__textarea" 
+                                placeholder="Escribe tu mensaje aquí..."
+                                rows="5"
+                                required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__text">
+                <!-- EDITABLE: Cambia el año y tu nombre -->
+                &copy; 2026 Cortez Jaime Jonathan S. Todos los derechos reservados.
+            </p>
+            <div class="footer__social">
+                <!-- EDITABLE: Agrega tus redes sociales -->
+                <a href="https://github.com/jonathcortezjai" target="_blank" class="footer__link">GitHub</a>
+                <a href="https://www.linkedin.com/in/jonathan-santiago-cortez-jaime-1261b53a8" target="_blank" class="footer__link">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         SCRIPT: Enlace a archivo JavaScript externo
+         ======================================== -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
